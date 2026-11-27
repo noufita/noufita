@@ -21,7 +21,7 @@ PASSIVE SKILL ... Building tools that make complex ideas easier to understand
 | | Skill | Unlocked abilities |
 |:-:|---|---|
 | 🧠 | **Machine Learning** | classification · risk prediction · model evaluation |
-| 💬 | **NLP & LLMs** | transformers · attention · fine-tuning · OCR |
+| 💬 | **NLP & LLMs** | transformers · attention · fine-tuning |
 | 🤖 | **AI Agents** | tool-using agents · natural language → SQL · local LLMs |
 | 📊 | **Data Analytics & BI** | SQL · dashboards · KPI analysis |
 
