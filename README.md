@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <img src="assets/banner-ar.svg" alt="أهلًا، أنا نوف — علوم البيانات والذكاء الاصطناعي" width="100%"/>
+</p>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2800&pause=900&color=A7F070&center=true&vCenter=true&width=700&lines=%3E+turning+messy+data+into+clear+insight;%3E+training+models+%26+building+agents;%3E+making+complex+ideas+easy+to+understand" alt="typing"/>
 </p>
 
@@ -15,6 +19,12 @@ MAIN QUEST ...... Machine Learning · NLP · AI Agents
 SPECIAL MOVE .... Turning messy data into clear insight
 PASSIVE SKILL ... Building tools that make complex ideas easier to understand
 ```
+
+<img src="assets/h-scores.svg" alt="High scores" width="100%"/>
+
+<p align="center">
+  <img src="assets/stats.svg" alt="Player card and top languages" width="100%"/>
+</p>
 
 <img src="assets/h-skills.svg" alt="Skill tree" width="100%"/>
 
