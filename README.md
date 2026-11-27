@@ -45,7 +45,6 @@ PASSIVE SKILL ... Building tools that make complex ideas easier to understand
 
 | | Quest | Mission |
 |:-:|---|---|
-| 🕹️ | **[Transformer-Lab](https://github.com/noufita/Transformer-Lab)** | Interactive platform for exploring Transformer architecture, attention, tensor shapes, and the math step by step |
 | ❤️ | **[MLprojectHeartdiseaserisk](https://github.com/noufita/MLprojectHeartdiseaserisk)** | Heart disease risk prediction with machine learning |
 | 🃏 | **[RecallProject](https://github.com/noufita/RecallProject)** | Spaced-repetition study tool built on the SM-2 algorithm |
 | 🛢️ | **[Oil](https://github.com/noufita/Oil)** | Oil price forecasting from economic and geopolitical signals |
